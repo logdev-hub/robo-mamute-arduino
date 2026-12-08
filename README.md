@@ -1,5 +1,7 @@
 # 🤖 Robô Mamute com Arduino UNO
 
+> **Tema:** IA e Tecnologia · [👤 Perfil de Leandro Pereira](https://github.com/logdev-hub)
+
 Robô didático baseado em **Arduino UNO**, utilizando:
 
 - Ponte H **L298N** para controle dos motores DC  
